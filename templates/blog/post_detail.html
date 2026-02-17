@@ -1,0 +1,86 @@
+﻿{% extends "base.html" %}
+{% block content %}
+<article class="card shadow-sm border-0 mb-4">
+    <div class="card-body">
+        <div class="article-metadata d-flex align-items-center">
+            <img src="{{ object.author.profile.image.url }}" class="rounded-circle me-2"
+                style="width: 40px; height: 40px; object-fit: cover;">
+            <div>
+                <a class="text-primary fw-bold text-decoration-none"
+                    href="{% url 'user-posts' object.author.username %}">{{ object.author }}</a>
+                <div class="text-muted small">{{ object.date_posted|date:"F d, Y" }}</div>
+            </div>
+            <div class="ms-auto">
+                {% if object.author == user %}
+                <div>
+                    <a class="btn btn-outline-secondary btn-sm me-1" href="{% url 'post-update' object.id %}">Update</a>
+                    <a class="btn btn-outline-danger btn-sm" href="{% url 'post-delete' object.id %}">Delete</a>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+        <h1 class="fw-bold my-3">{{ object.title }}</h1>
+        {% if object.category %}
+        <p><span class="badge bg-secondary">{{ object.category }}</span></p>
+        {% endif %}
+        {% if object.image %}
+        <img src="{{ object.image.url }}" class="img-fluid rounded mb-4" style="width: 100%; object-fit: cover;">
+        {% endif %}
+        <div class="article-content border-top pt-3">
+            {{ object.content|safe }}
+        </div>
+
+        <hr>
+
+        <div class="d-flex align-items-center mb-4">
+            <form action="{% url 'like-post' object.pk %}" method="POST">
+                {% csrf_token %}
+                {% if user.is_authenticated %}
+                <button type="submit" name="post_id" value="{{ object.id }}"
+                    class="btn {% if liked %}btn-danger{% else %}btn-outline-danger{% endif %} btn-sm">
+                    <i class="{% if liked %}fas{% else %}far{% endif %} fa-heart me-1"></i> {{ total_likes }} Likes
+                </button>
+                {% else %}
+                <button class="btn btn-outline-danger btn-sm disabled">
+                    <i class="far fa-heart me-1"></i> {{ total_likes }} Likes
+                </button>
+                <small class="text-muted ms-2"><a href="{% url 'login' %}">Log in</a> to like this post</small>
+                {% endif %}
+            </form>
+        </div>
+
+        <!-- Comments Section -->
+        <div class="bg-light p-4 rounded-3">
+            <h4 class="fw-bold mb-4">Comments ({{ comments.count }})</h4>
+
+            {% for comment in comments %}
+            <div class="mb-3 pb-3 border-bottom">
+                <div class="d-flex justify-content-between align-items-center">
+                    <strong class="text-primary">{{ comment.name }}</strong>
+                    <small class="text-muted">{{ comment.date_added|date:"F d, Y" }}</small>
+                </div>
+                <p class="mb-0 mt-2">{{ comment.body }}</p>
+            </div>
+            {% empty %}
+            <p class="text-muted italic">No comments yet. Be the first to share your thoughts!</p>
+            {% endfor %}
+
+            <!-- Add Comment Form -->
+            <div class="mt-4">
+                <h5 class="fw-bold mb-3">Leave a comment</h5>
+                <form action="{% url 'add-comment' object.pk %}" method="POST">
+                    {% csrf_token %}
+                    <div class="mb-3">
+                        <input type="text" name="name" class="form-control" placeholder="Your name" required>
+                    </div>
+                    <div class="mb-3">
+                        <textarea name="body" class="form-control" rows="3" placeholder="Write your comment..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Post Comment</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</article>
+{% endblock content %}

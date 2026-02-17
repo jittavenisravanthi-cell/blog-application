@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 class="mb-3">Dashboard for {{ user.username }}</h1>
+<div class="row">
+    <div class="col-md-4">
+        <div class="card bg-light mb-3">
+            <div class="card-header">Total Posts</div>
+            <div class="card-body">
+                <h5 class="card-title">{{ total_posts }}</h5>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card bg-light mb-3">
+            <div class="card-header">Total Views</div>
+            <div class="card-body">
+                <h5 class="card-title">{{ total_views }}</h5>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card bg-light mb-3">
+            <div class="card-header">Total Likes</div>
+            <div class="card-body">
+                <h5 class="card-title">{{ total_likes }}</h5>
+            </div>
+        </div>
+    </div>
+</div>
+
+<h3 class="mt-4">My Latest Posts</h3>
+{% for post in latest_posts %}
+<article class="media content-section">
+    <img class="rounded-circle article-img" src="{{ post.author.profile.image.url }}">
+    <div class="media-body">
+        <div class="article-metadata">
+            <a class="mr-2" href="{% url 'user-posts' post.author.username %}">{{ post.author }}</a>
+            <small class="text-muted">{{ post.date_posted|date:"F d, Y" }}</small>
+        </div>
+        <h2><a class="article-title" href="{% url 'post-detail' post.id %}">{{ post.title }}</a></h2>
+        <p class="article-content">{{ post.content|safe|truncatewords:20 }}</p>
+        <div class="text-muted">
+            <small>Views: {{ post.views_count }} | Likes: {{ post.total_likes }}</small>
+        </div>
+    </div>
+</article>
+{% empty %}
+<p>You haven't created any posts yet.</p>
+{% endfor %}
+{% endblock content %}

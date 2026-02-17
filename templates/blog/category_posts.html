@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 class="mb-4 fw-bold">Posts in Category: {{ view.kwargs.category }}</h1>
+{% for post in posts %}
+<article class="card shadow-sm border-0 mb-4 post-card">
+    <div class="card-body">
+        <div class="article-metadata d-flex align-items-center">
+            <img src="{{ post.author.profile.image.url }}" class="rounded-circle me-2"
+                style="width: 30px; height: 30px; object-fit: cover;">
+            <a class="text-primary fw-bold text-decoration-none me-2"
+                href="{% url 'user-posts' post.author.username %}">{{ post.author }}</a>
+            <small class="text-muted">{{ post.date_posted|date:"F d, Y" }}</small>
+        </div>
+        <h2><a class="article-title" href="{% url 'post-detail' post.pk %}">{{ post.title }}</a></h2>
+        <div class="article-content text-muted">
+            {{ post.content|safe|truncatewords:30 }}
+        </div>
+    </div>
+</article>
+{% endfor %}
+<!-- Pagination -->
+{% endblock content %}

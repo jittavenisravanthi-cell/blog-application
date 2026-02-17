@@ -1,0 +1,156 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-16 12:45+0000\n"
+"PO-Revision-Date: 2026-02-16 12:45+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ta\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Home"
+msgstr "முகப்பு"
+
+msgid "About"
+msgstr "பற்றி"
+
+msgid "Language"
+msgstr "மொழி"
+
+msgid "Search posts..."
+msgstr "பதிவுகளைத் தேடுங்கள்..."
+
+msgid "Search"
+msgstr "தேடு"
+
+msgid "New Post"
+msgstr "புதிய பதிவு"
+
+msgid "Profile"
+msgstr "சுயவிவரம்"
+
+msgid "Logout"
+msgstr "வெளியேறு"
+
+msgid "Login"
+msgstr "உள்நுழை"
+
+msgid "Register"
+msgstr "பதிவு செய்"
+
+msgid "DevBlog"
+msgstr "டெவ்ப்ளாக்"
+
+msgid "Categories"
+msgstr "வகைகள்"
+
+msgid "No categories available."
+msgstr "வகைகள் எதுவும் இல்லை."
+
+msgid "Latest Posts"
+msgstr "சமீபத்திய பதிவுகள்"
+
+msgid "Read More"
+msgstr "மேலும் படிக்க"
+
+msgid "First"
+msgstr "முதல்"
+
+msgid "Previous"
+msgstr "முந்தைய"
+
+msgid "Next"
+msgstr "அடுத்து"
+
+msgid "Last"
+msgstr "கடைசி"
+
+msgid "About DevBlog"
+msgstr "டெவ்ப்ளாக் பற்றி"
+
+msgid "Join Our Community"
+msgstr "எங்கள் சமூகத்தில் இணையுங்கள்"
+
+msgid "Write Your First Post"
+msgstr "உங்கள் முதல் பதிவை எழுதுங்கள்"
+
+msgid "Empowering developers to share their journey."
+msgstr "டெவலப்பர்கள் தங்கள் பயணத்தைப் பகிர்ந்து கொள்ள அதிகாரம் அளிப்பது."
+
+msgid "Our Mission"
+msgstr "எங்கள் நோக்கம்"
+
+msgid "What We Offer"
+msgstr "நாங்கள் வழங்குவது"
+
+msgid "Ready to start sharing?"
+msgstr "பகிரத் தயாரா?"
+
+msgid "Update"
+msgstr "புதுப்பிக்கவும்"
+
+msgid "Delete"
+msgstr "அழிக்கவும்"
+
+msgid "Likes"
+msgstr "விருப்பங்கள்"
+
+msgid "Log in"
+msgstr "உள்நுழை"
+
+msgid "to like this post"
+msgstr "இந்த இடுகையை விரும்புவதற்கு"
+
+msgid "Comments"
+msgstr "கருத்துகள்"
+
+msgid "Leave a comment"
+msgstr "ஒரு கருத்தை இடுங்கள்"
+
+msgid "Your name"
+msgstr "உங்கள் பெயர்"
+
+msgid "Write your comment..."
+msgstr "உங்கள் கருத்தை எழுதுங்கள்..."
+
+msgid "Post Comment"
+msgstr "கருத்தை இடுங்கள்"
+
+msgid "Sign Up"
+msgstr "பதிவுபெறு"
+
+msgid "Already Have An Account?"
+msgstr "ஏற்கனவே கணக்கு வைத்திருக்கிறீர்களா?"
+
+msgid "Log In"
+msgstr "உள்நுழை"
+
+msgid "Login to DevBlog"
+msgstr "டெவ்ப்ளாக்-குள் நுழையுங்கள்"
+
+msgid "Forgot Password?"
+msgstr "கடவுச்சொல்லை மறந்துவிட்டீர்களா?"
+
+msgid "Need An Account?"
+msgstr "கணக்கு வேண்டுமா?"
+
+msgid "Sign Up Now"
+msgstr "இப்போது பதிவுபெறுங்கள்"
+
+msgid "You have been logged out"
+msgstr "நீங்கள் வெளியேற்றப்பட்டீர்கள்"
+
+msgid "Thank you for spending time with us today."
+msgstr "இன்று எங்களுடன் நேரம் செலவிட்டதற்கு நன்றி."
+
+msgid "Log In Again"
+msgstr "மீண்டும் உள்நுழையவும்"
+
+msgid "Profile Information"
+msgstr "சுயவிவர தகவல்"
+
+msgid "Update Profile"
+msgstr "சுயவிவரத்தைப் புதுப்பிக்கவும்"

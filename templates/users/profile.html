@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% load crispy_forms_tags %}
+{% block content %}
+<div class="profile-section">
+    <div class="d-flex align-items-center mb-5 border-bottom pb-4">
+        <img class="rounded-circle account-img shadow-sm" src="{{ user.profile.image.url }}">
+        <div class="media-body">
+            <h2 class="fw-bold mb-1">{{ user.username }}</h2>
+            <p class="text-secondary mb-0">{{ user.email }}</p>
+            {% if user.profile.bio %}
+            <p class="mt-2 text-muted">{{ user.profile.bio }}</p>
+            {% endif %}
+        </div>
+    </div>
+
+    <h4 class="fw-bold mb-4">Profile Information</h4>
+    <form method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                {{ u_form.username|as_crispy_field }}
+            </div>
+            <div class="col-md-6 mb-3">
+                {{ u_form.email|as_crispy_field }}
+            </div>
+        </div>
+        <div class="mb-3">
+            {{ p_form.bio|as_crispy_field }}
+        </div>
+        <div class="mb-4">
+            {{ p_form.image|as_crispy_field }}
+        </div>
+        <div class="form-group pt-3 border-top">
+            <button class="btn btn-primary px-5 shadow-sm" type="submit">Update Profile</button>
+        </div>
+    </form>
+</div>
+{% endblock content %}

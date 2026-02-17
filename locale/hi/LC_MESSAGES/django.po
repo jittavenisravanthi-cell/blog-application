@@ -1,0 +1,276 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-16 12:45+0000\n"
+"PO-Revision-Date: 2026-02-16 12:45+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Home"
+msgstr "होम"
+
+msgid "About"
+msgstr "के बारे में"
+
+msgid "Language"
+msgstr "भाषा"
+
+msgid "Search posts..."
+msgstr "पोस्ट खोजें..."
+
+msgid "Search"
+msgstr "खोजें"
+
+msgid "New Post"
+msgstr "नई पोस्ट"
+
+msgid "Profile"
+msgstr "प्रोफ़ाइल"
+
+msgid "Logout"
+msgstr "लॉग आउट"
+
+msgid "Login"
+msgstr "लॉगिन"
+
+msgid "Register"
+msgstr "पंजीकरण"
+
+msgid "DevBlog"
+msgstr "डेवब्लॉग"
+
+msgid "Categories"
+msgstr "श्रेणियाँ"
+
+msgid "No categories available."
+msgstr "कोई श्रेणियां उपलब्ध नहीं हैं।"
+
+msgid "Latest Posts"
+msgstr "नवीनतम पोस्ट"
+
+msgid "Read More"
+msgstr "और पढ़ें"
+
+msgid "First"
+msgstr "प्रथम"
+
+msgid "Previous"
+msgstr "पिछला"
+
+msgid "Next"
+msgstr "अगला"
+
+msgid "Last"
+msgstr "अंतिम"
+
+msgid "About DevBlog"
+msgstr "डेवब्लॉग के बारे में"
+
+msgid "Join Our Community"
+msgstr "हमारे समुदाय में शामिल हों"
+
+msgid "Write Your First Post"
+msgstr "अपनी पहली पोस्ट लिखें"
+
+msgid "Empowering developers to share their journey."
+msgstr "डेवलपर्स को अपनी यात्रा साझा करने के लिए सशक्त बनाना।"
+
+msgid "Our Mission"
+msgstr "हमारा लक्ष्य"
+
+msgid "What We Offer"
+msgstr "हम क्या प्रदान करते हैं"
+
+msgid "Ready to start sharing?"
+msgstr "साझा करना शुरू करने के लिए तैयार हैं?"
+
+msgid "Update"
+msgstr "अपडेट करें"
+
+msgid "Delete"
+msgstr "हटाएं"
+
+msgid "Likes"
+msgstr "पसंद"
+
+msgid "Log in"
+msgstr "लॉग इन करें"
+
+msgid "to like this post"
+msgstr "इस पोस्ट को पसंद करने के लिए"
+
+msgid "Comments"
+msgstr "टिप्पणियाँ"
+
+msgid "Leave a comment"
+msgstr "एक टिप्पणी छोड़ें"
+
+msgid "Your name"
+msgstr "आपका नाम"
+
+msgid "Write your comment..."
+msgstr "अपनी टिप्पणी लिखें..."
+
+msgid "Post Comment"
+msgstr "टिप्पणी पोस्ट करें"
+
+msgid "Sign Up"
+msgstr "साइन अप करें"
+
+msgid "Already Have An Account?"
+msgstr "क्या पहले से ही एक खाता है?"
+
+msgid "Log In"
+msgstr "लॉग इन करें"
+
+msgid "Login to DevBlog"
+msgstr "डेवब्लॉग में लॉगिन करें"
+
+msgid "Forgot Password?"
+msgstr "पासवर्ड भूल गए?"
+
+msgid "Need An Account?"
+msgstr "क्या आपको खाते की आवश्यकता है?"
+
+msgid "Sign Up Now"
+msgstr "अभी साइन अप करें"
+
+msgid "You have been logged out"
+msgstr "आपको लॉग आउट कर दिया गया है"
+
+msgid "Thank you for spending time with us today."
+msgstr "आज हमारे साथ समय बिताने के लिए धन्यवाद।"
+
+msgid "Log In Again"
+msgstr "फिर से लॉग इन करें"
+
+msgid "Profile Information"
+msgstr "प्रोफ़ाइल जानकारी"
+
+msgid "Update Profile"
+msgstr "प्रोफ़ाइल अपडेट करें"
+
+msgid "name"
+msgstr "नाम"
+
+msgid "category"
+msgstr "श्रेणी"
+
+msgid "categories"
+msgstr "श्रेणियाँ"
+
+msgid "title"
+msgstr "शीर्षक"
+
+msgid "content"
+msgstr "विषय"
+
+msgid "date posted"
+msgstr "पोस्ट करने की तिथि"
+
+msgid "author"
+msgstr "लेखक"
+
+msgid "image"
+msgstr "छवि"
+
+msgid "likes"
+msgstr "पसंद"
+
+msgid "views count"
+msgstr "दृश्य संख्या"
+
+msgid "post"
+msgstr "पोस्ट"
+
+msgid "body"
+msgstr "मुख्य भाग"
+
+msgid "date added"
+msgstr "जोड़ने की तिथि"
+
+msgid "user"
+msgstr "उपयोगकर्ता"
+
+msgid "bio"
+msgstr "बायो"
+
+msgid "%(username)s Profile"
+msgstr "%(username)s प्रोफ़ाइल"
+
+msgid "Post Title"
+msgstr "पोस्ट शीर्षक"
+
+msgid "Email Address"
+msgstr "ईमेल पता"
+
+msgid "Username"
+msgstr "उपयोगकर्ता नाम"
+
+msgid "Full Name"
+msgstr "पूरा नाम"
+
+msgid "Comment Body"
+msgstr "टिप्पणी का मुख्य भाग"
+
+msgid "Profile Picture"
+msgstr "प्रोफ़ाइल तस्वीर"
+
+msgid "Bio Information"
+msgstr "बायो जानकारी"
+
+msgid "Your account has been created! You are now able to log in."
+msgstr "आपका खाता बना दिया गया है! अब आप लॉग इन कर सकते हैं।"
+
+msgid "Your account has been updated!"
+msgstr "आपका खाता अपडेट कर दिया गया है!"
+
+msgid "Reset Password"
+msgstr "पासवर्ड रीसेट करें"
+
+msgid "Send Reset Instruction"
+msgstr "रीसेट निर्देश भेजें"
+
+msgid "Email Sent!"
+msgstr "ईमेल भेज दिया गया!"
+
+msgid "An email has been sent with instructions to reset your password. Please check your inbox."
+msgstr "आपके पासवर्ड को रीसेट करने के निर्देशों के साथ एक ईमेल भेजा गया है। कृपया अपना इनबॉक्स जांचें।"
+
+msgid "Set New Password"
+msgstr "नया पासवर्ड सेट करें"
+
+msgid "Success!"
+msgstr "सफलता!"
+
+msgid "Your password has been successfully reset."
+msgstr "आपका पासवर्ड सफलतापूर्वक रीसेट कर दिया गया है।"
+
+msgid "Posts in Category:"
+msgstr "श्रेणी में पोस्ट:"
+
+msgid "Delete Post?"
+msgstr "पोस्ट हटाएं?"
+
+msgid "Are you sure you want to delete the post:"
+msgstr "क्या आप वाकई पोस्ट हटाना चाहते हैं:"
+
+msgid "Delete Permanently"
+msgstr "स्थायी रूप से हटाएं"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgid "Update Post"
+msgstr "पोस्ट अपडेट करें"
+
+msgid "New Post"
+msgstr "नई पोस्ट"
+
+msgid "Publish Post"
+msgstr "पोस्ट साझा करें"

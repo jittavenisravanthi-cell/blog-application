@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card shadow-sm border-0">
+    <div class="card-body">
+        <h2 class="fw-bold mb-4">Delete Post?</h2>
+        <p class="text-muted">Are you sure you want to delete the post: <strong class="text-dark">"{{
+                object.title }}"</strong>?</p>
+        <form method="POST">
+            {% csrf_token %}
+            <div class="mt-4">
+                <button class="btn btn-danger shadow-sm px-4" type="submit">Delete Permanently</button>
+                <a href="{% url 'post-detail' object.id %}" class="btn btn-outline-secondary px-4 ms-2">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock content %}
